@@ -1,0 +1,6 @@
+{
+  "name": "Vila dos Blocos",
+  "description": "Jogo educativo 3D em low poly para ensinar crianças de 5 a 12 anos a usar mouse, teclado e digitar em português do Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

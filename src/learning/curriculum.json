@@ -1,0 +1,132 @@
+{
+  "lettersSimple": ["A", "E", "I", "O", "U", "B", "C", "D", "L", "M", "P", "S"],
+  "lettersFull": [
+    "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+    "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"
+  ],
+  "numbers": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+  "homeRowLetters": ["A", "S", "D", "F", "G", "H", "J", "K", "L", "Ç"],
+  "specialKeys": [
+    {
+      "key": " ",
+      "label": "Espaço",
+      "emoji": "🟦",
+      "voicePrompt": "Aperte a barra de espaço bem grandona!"
+    },
+    {
+      "key": "Enter",
+      "label": "Enter",
+      "emoji": "↩️",
+      "voicePrompt": "Aperte a tecla Enter para confirmar!"
+    },
+    {
+      "key": "Backspace",
+      "label": "Apagar",
+      "emoji": "⌫",
+      "voicePrompt": "Aperte a tecla Apagar para voltar uma letra!"
+    },
+    {
+      "key": "Shift",
+      "label": "Shift",
+      "emoji": "⬆️",
+      "voicePrompt": "Aperte a tecla Shift para deixar a letra grandona!"
+    }
+  ],
+  "syllables": [
+    "BA", "BE", "BI", "BO", "BU",
+    "CA", "CO", "CU", "DA", "DE",
+    "LA", "LE", "LI", "LO", "LU",
+    "MA", "ME", "MI", "MO", "MU",
+    "PA", "PE", "PI", "PO", "PU",
+    "SA", "SE", "SI", "SO", "SU"
+  ],
+  "words": [
+    { "word": "SOL", "emoji": "☀️", "syllables": ["SOL"], "level": 1, "hasAccent": false, "hint": "Brilha no céu!" },
+    { "word": "LUA", "emoji": "🌙", "syllables": ["LU", "A"], "level": 1, "hasAccent": false, "hint": "Aparece à noite!" },
+    { "word": "UVA", "emoji": "🍇", "syllables": ["U", "VA"], "level": 1, "hasAccent": false, "hint": "Frutinha roxa!" },
+    { "word": "OVO", "emoji": "🥚", "syllables": ["O", "VO"], "level": 1, "hasAccent": false, "hint": "A galinha bota!" },
+    { "word": "BOLA", "emoji": "⚽", "syllables": ["BO", "LA"], "level": 2, "hasAccent": false, "hint": "Rola no campo!" },
+    { "word": "CASA", "emoji": "🏠", "syllables": ["CA", "SA"], "level": 2, "hasAccent": false, "hint": "Onde a gente mora!" },
+    { "word": "GATO", "emoji": "🐱", "syllables": ["GA", "TO"], "level": 2, "hasAccent": false, "hint": "Faz miau!" },
+    { "word": "PATO", "emoji": "🦆", "syllables": ["PA", "TO"], "level": 2, "hasAccent": false, "hint": "Nada na lagoa!" },
+    { "word": "SAPO", "emoji": "🐸", "syllables": ["SA", "PO"], "level": 2, "hasAccent": false, "hint": "Pula na água!" },
+    { "word": "PIPA", "emoji": "🪁", "syllables": ["PI", "PA"], "level": 2, "hasAccent": false, "hint": "Voa com o vento!" },
+    { "word": "DADO", "emoji": "🎲", "syllables": ["DA", "DO"], "level": 2, "hasAccent": false, "hint": "Tem seis lados!" },
+    { "word": "FLOR", "emoji": "🌸", "syllables": ["FLOR"], "level": 3, "hasAccent": false, "hint": "Cheirosa no jardim!" },
+    { "word": "URSO", "emoji": "🐻", "syllables": ["UR", "SO"], "level": 3, "hasAccent": false, "hint": "Peludo e forte!" },
+    { "word": "PEIXE", "emoji": "🐟", "syllables": ["PEI", "XE"], "level": 3, "hasAccent": false, "hint": "Nada no mar!" },
+    { "word": "LEÃO", "emoji": "🦁", "syllables": ["LE", "ÃO"], "level": 4, "hasAccent": true, "hint": "Rei da selva com til no A!" },
+    { "word": "MAÇÃ", "emoji": "🍎", "syllables": ["MA", "ÇÃ"], "level": 4, "hasAccent": true, "hint": "Fruta vermelha com cedilha!" },
+    { "word": "CAFÉ", "emoji": "☕", "syllables": ["CA", "FÉ"], "level": 4, "hasAccent": true, "hint": "Acento agudo no E!" },
+    { "word": "PÃO", "emoji": "🍞", "syllables": ["PÃO"], "level": 4, "hasAccent": true, "hint": "Quentinho da padaria!" },
+    { "word": "CORAÇÃO", "emoji": "❤️", "syllables": ["CO", "RA", "ÇÃO"], "level": 5, "hasAccent": true, "hint": "Bate forte no peito!" },
+    { "word": "JACARÉ", "emoji": "🐊", "syllables": ["JA", "CA", "RÉ"], "level": 5, "hasAccent": true, "hint": "Tem acento no E!" },
+    { "word": "ÁRVORE", "emoji": "🌳", "syllables": ["ÁR", "VO", "RE"], "level": 5, "hasAccent": true, "hint": "Acento no A!" },
+    { "word": "ÔNIBUS", "emoji": "🚌", "syllables": ["Ô", "NI", "BUS"], "level": 5, "hasAccent": true, "hint": "Chapéu no O!" },
+    { "word": "TECLADO", "emoji": "⌨️", "syllables": ["TE", "CLA", "DO"], "level": 5, "hasAccent": false, "hint": "Usado para escrever!" },
+    { "word": "EXPLORAÇÃO", "emoji": "🧭", "syllables": ["EX", "PLO", "RA", "ÇÃO"], "level": 5, "hasAccent": true, "hint": "Aventura pela vila!" }
+  ],
+  "sentences": [
+    { "text": "OI AMIGO", "emoji": "👋", "level": 1, "voicePrompt": "Vamos digitar: OI AMIGO" },
+    { "text": "BOM DIA", "emoji": "☀️", "level": 1, "voicePrompt": "Vamos escrever: BOM DIA" },
+    { "text": "O GATO PULA", "emoji": "🐱", "level": 2, "voicePrompt": "Escreva a frase: O GATO PULA" },
+    { "text": "A BOLA ROLA", "emoji": "⚽", "level": 2, "voicePrompt": "Escreva a frase: A BOLA ROLA" },
+    { "text": "EU AMO BRINCAR", "emoji": "🎉", "level": 3, "voicePrompt": "Escreva: EU AMO BRINCAR" },
+    { "text": "A MAÇÃ É DOCE", "emoji": "🍎", "level": 4, "voicePrompt": "Escreva com acento: A MAÇÃ É DOCE" },
+    { "text": "TICO VOA NO CÉU", "emoji": "🐦", "level": 5, "voicePrompt": "Escreva a história: TICO VOA NO CÉU" },
+    { "text": "EXPLORAR O MUNDO É MUITO LEGAL", "emoji": "🗺️", "level": 5, "voicePrompt": "Desafio avançado: EXPLORAR O MUNDO É MUITO LEGAL" }
+  ],
+  "copyPhrases": [
+    "VILA ALEGRE",
+    "SOL BRILHANTE",
+    "AMIGO TICO",
+    "ESTRELA DE OURO",
+    "CORAÇÃO FELIZ"
+  ],
+  "musicNotes": [
+    { "key": "A", "noteName": "Dó", "freq": 261.63, "color": "#ef4444", "emoji": "🔴" },
+    { "key": "S", "noteName": "Ré", "freq": 293.66, "color": "#f97316", "emoji": "🟠" },
+    { "key": "D", "noteName": "Mi", "freq": 329.63, "color": "#facc15", "emoji": "🟡" },
+    { "key": "F", "noteName": "Fá", "freq": 349.23, "color": "#22c55e", "emoji": "🟢" },
+    { "key": "G", "noteName": "Sol", "freq": 392.00, "color": "#38bdf8", "emoji": "🔵" },
+    { "key": "H", "noteName": "Lá", "freq": 440.00, "color": "#6366f1", "emoji": "🟣" },
+    { "key": "J", "noteName": "Si", "freq": 493.88, "color": "#ec4899", "emoji": "🌸" }
+  ],
+  "stickers": [
+    { "id": "sticker_balloon", "name": "Balão Festivo", "emoji": "🎈", "island": "mouse" },
+    { "id": "sticker_chest", "name": "Baú Mágico", "emoji": "🧰", "island": "mouse" },
+    { "id": "sticker_abacus", "name": "Bloco 123", "emoji": "🔢", "island": "numbers" },
+    { "id": "sticker_abc", "name": "Bloco ABC", "emoji": "🔤", "island": "letters" },
+    { "id": "sticker_tico", "name": "Tico Guloso", "emoji": "🐦", "island": "letters" },
+    { "id": "sticker_lion", "name": "Leão Amigo", "emoji": "🦁", "island": "words" },
+    { "id": "sticker_apple", "name": "Maçã Brilhante", "emoji": "🍎", "island": "words" },
+    { "id": "sticker_book", "name": "Livro Encantado", "emoji": "📖", "island": "stories" },
+    { "id": "sticker_music", "name": "Nota Dourada", "emoji": "🎵", "island": "music" },
+    { "id": "sticker_logic", "name": "Cubo Lógico", "emoji": "🧩", "island": "logic" },
+    { "id": "sticker_star", "name": "Super Explorador", "emoji": "🌟", "island": "hub" }
+  ],
+  "cosmetics": [
+    { "id": "hat_cap", "name": "Boné Azul", "type": "hat", "value": "cap", "cost": 5 },
+    { "id": "hat_explorer", "name": "Chapéu Aventureiro", "type": "hat", "value": "explorer", "cost": 10 },
+    { "id": "hat_wizard", "name": "Chapéu Mágico", "type": "hat", "value": "wizard", "cost": 15 },
+    { "id": "hat_crown", "name": "Coroa Dourada", "type": "hat", "value": "crown", "cost": 20 },
+    { "id": "shirt_coral", "name": "Camisa Coral", "type": "shirt", "value": "#f97316", "cost": 5 },
+    { "id": "shirt_mint", "name": "Camisa Menta", "type": "shirt", "value": "#10b981", "cost": 5 },
+    { "id": "shirt_violet", "name": "Camisa Violeta", "type": "shirt", "value": "#8b5cf6", "cost": 8 },
+    { "id": "house_sunny", "name": "Casa Solar", "type": "house", "value": "#fef08a", "cost": 10 },
+    { "id": "house_sky", "name": "Casa Celeste", "type": "house", "value": "#bae6fd", "cost": 10 }
+  ],
+  "encouragements": [
+    "Muito bem!",
+    "Incrível!",
+    "Você conseguiu!",
+    "Mandou super bem!",
+    "Show de bola!",
+    "Parabéns, explorador!"
+  ],
+  "gentleHints": [
+    "Quase lá! Olhe a tecla piscando!",
+    "Você consegue! Tente com calma!",
+    "Veja onde o Tico está apontando!"
+  ]
+}
